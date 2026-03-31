@@ -1,3 +1,22 @@
+## Project Overview
+This repository contains a machine learning pipeline designed to predict venture capital startup outcomes (IPO, Acquisition, or Failure) using tabular financial data. Because successful IPOs are extremely rare, the dataset suffers from severe class imbalance. This project explores whether we can solve this by combining unsupervised pattern discovery with a powerful supervised classification model.
+
+# Research Question
+Does injecting unsupervised macro-financial profiles (via K-Means clustering) into a cost-sensitive supervised ensemble (XGBoost) improve the prediction of rare IPO events compared to standard baseline models?
+
+Methods & Technologies Used
+Data Preprocessing: Standard Scaling, One-Hot Encoding
+
+Imbalance Handling: Cost-Sensitive Learning (Balanced Sample Weights)
+
+Supervised Baselines (Track A): Logistic Regression, Decision Trees, Random Forest, Neural Networks
+
+Unsupervised Clustering (Track B): K-Means Clustering, Principal Component Analysis (PCA), Hierarchical Clustering (Dendrograms)
+
+Mathematical Validation: Elbow Method, Silhouette Score Optimization, Davies-Bouldin Index
+
+Hybrid Evaluation (Track C): Extreme Gradient Boosting (XGBoost), Ablation Study
+
 ```python
 import kagglehub
 
